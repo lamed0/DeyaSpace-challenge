@@ -2,6 +2,8 @@
 
 Test technique DeyaSPACE (stage développeur web). Un petit site pour consulter, chercher et ajouter des recettes de cuisine.
 
+**Site en ligne :** <https://deya-space-challenge.vercel.app/>
+
 **Stack :** React + Vite (front), NestJS (API), Supabase (base de données Postgres et authentification).
 
 ## Lancer le projet
@@ -86,7 +88,7 @@ Le titre vide est refusé à deux endroits : dans le formulaire (message d'erreu
 - Connexion avec Supabase Auth : seules les personnes connectées peuvent ajouter une recette. Une page `/login` donne accès au tableau de bord, et un mode **visiteur** (lecture seule) permet de consulter sans compte.
 - Design lisible sur téléphone : la page ne défile pas, seules la liste et le détail défilent. Sur téléphone, le détail s'ouvre en plein écran.
 
-**Pas fait :** la mise en ligne n'est pas faite, les étapes pour Vercel sont décrites plus bas.
+**Mise en ligne :** le site est déployé sur Vercel : <https://deya-space-challenge.vercel.app/>. Les étapes sont décrites plus bas.
 
 ## Mise en ligne sur Vercel (un seul projet)
 
@@ -107,7 +109,7 @@ Comment ça se déploie :
 
 Les variables `VITE_…` sont intégrées au moment du build : après un changement, il faut redéployer. Dans Supabase (**Authentication → URL Configuration**), mettre l'adresse du site dans *Site URL*.
 
-La fonction a été testée en local (lecture des recettes, erreurs 404 et 401), mais pas encore sur Vercel même. En local, on peut aussi tout lancer avec un seul serveur : `npm run build` puis `npm start` (<http://localhost:3000>).
+La fonction a été testée en local (lecture des recettes, erreurs 404 et 401) puis déployée sur Vercel. En local, on peut aussi tout lancer avec un seul serveur : `npm run build` puis `npm start` (<http://localhost:3000>).
 
 ## Ce qui a posé problème ou reste limité
 
